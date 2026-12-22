@@ -1,0 +1,18 @@
+const CACHE_NAME = "equestria-girls-2014-pwa-v1";
+const APP_FILES = ["./_Incapsula_Resource.js", "./LEEME.txt", "./index.html", "./json/equestria_girls_en_US.json", "./json/equestria_girls_es_MX.json", "./json/adjustments_es_MX.css", "./json/adjustments_pt_BR.css", "./json/equestria_girls_pt_BR.json", "./audio/03_arrow_over.ogg", "./audio/The_Rainbooms.ogg", "./audio/cafeteria.ogg", "./audio/04_arrow_down.ogg", "./audio/02_smallUI.ogg", "./audio/06_mainUI_secondary.ogg", "./audio/01_mainUI.ogg", "./audio/vif_pres.ogg", "./audio/07_print.ogg", "./audio/The_Dazzlings.ogg", "./audio/05_answer.ogg", "./styles/vendor.min.css", "./styles/main.min.css", "./scripts/omniture-tracking.js", "./scripts/modernizr.min.js", "./scripts/localize.min.js", "./scripts/main.min.js", "./scripts/vendor.min.js", "./images/print-bg.jpg", "./images/language_pt_BR.png", "./images/Cafeteria_Layout_Right.jpg", "./images/intro_cafeteria_scene.jpg", "./images/Cafeteria_Layout_Left.jpg", "./images/language_bg.png", "./images/htp-img-3.png", "./images/intro_pony_group.png", "./images/language_en.png", "./images/htp-img-1.png", "./images/transparent-bg.png", "./images/ticket-bg.png", "./images/htp-img-2.png", "./images/main-sprite.png", "./images/main_light.png", "./images/language_es.png", "./images/htp-img-2_fr-ca.png", "./images/concert_bg.jpg", "./images/sprites/sparkles(1).png", "./images/sprites/marks_2.png", "./images/sprites/marks_1.png", "./images/sprites/concert_misc.png", "./images/sprites/crowd.png", "./images/sprites/marks_3.png", "./images/sprites/dance_3.png", "./images/sprites/marks_5.png", "./images/sprites/speaker.png", "./images/sprites/marks_4.png", "./images/sprites/sparkles.png", "./images/sprites/dance_1.png", "./images/sprites/dance_2.png", "./images/sprites/marks_6.png", "./images/vif-marks/vif-marks.png", "./images/print/Adagio_Dazzle.png", "./images/cafeteria_ponys/Rarity.png", "./images/cafeteria_ponys/Sunset_Shimmer.png", "./images/cafeteria_ponys/Sonata_Dusk.png", "./images/cafeteria_ponys/Aria_Blaze.png", "./images/cafeteria_ponys/Rainbow_Dash.png", "./images/cafeteria_ponys/Fluttershy.png", "./images/cafeteria_ponys/Trixie.png", "./images/cafeteria_ponys/Applejack.png", "./images/cafeteria_ponys/Adagio_Dazzle.png", "./images/cafeteria_ponys/Twilight_Sparkle.png", "./images/cafeteria_ponys/Pinkie_Pie.png", "./fonts/hvd_comic_serif_pro-webfont.eot", "./fonts/sourcesanspro-black-webfont.ttf", "./fonts/hvd_comic_serif_pro-webfont.svg", "./fonts/stylesheet.css", "./fonts/sourcesanspro-black-webfont.woff", "./fonts/sourcesanspro-black-webfont.eot", "./fonts/sourcesanspro-black-webfont.svg", "./fonts/hvd_comic_serif_pro-webfont.woff", "./fonts/hvd_comic_serif_pro-webfont.ttf", "./icon-192.png", "./icon-512.png", "./favicon.ico", "./apple-touch-icon.png", "./manifest.json", "./service-worker.js", "./"];
+
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
+  event.respondWith(caches.match(event.request).then(cached => cached || fetch(event.request).then(response => {
+    if (response && response.ok) { const copy = response.clone(); caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy)); }
+    return response;
+  })));
+});
