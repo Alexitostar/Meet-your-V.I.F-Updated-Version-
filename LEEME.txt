@@ -1,0 +1,23 @@
+Equestria Girls 2014 - paquete reparado (sin audio)
+
+Estructura restaurada para que coincidan las rutas que espera index.html:
+- styles/ : hojas de estilo
+- scripts/ : JavaScript
+- images/ : imágenes y subcarpetas
+- fonts/ : hoja de fuentes
+- json/ : aquí van los archivos JSON de idioma
+
+AUDIO: se quitaron los archivos de audio del manifiesto del precargador y las llamadas de reproducción.
+
+JSON: localize.min.js solicita esta ruta según la variable `locale`:
+  json/equestria_girls_<locale>.json
+Ejemplo: si locale vale `es_MX`, el archivo debe llamarse:
+  json/equestria_girls_es_MX.json
+
+También se carga una hoja de ajustes con esta ruta:
+  json/adjustments_<locale>.css
+El ZIP incluye adjustments_es_MX.css en json/.
+
+NOTA: este paquete todavía necesita el JSON de idioma correcto para mostrar los textos. Algunas imágenes de personajes secundarios (por ejemplo Celestia, DJ Pon-3, Luna y otras) no venían en el ZIP original y no se inventaron.
+Abre index.html mediante un servidor local (no file://), porque la carga del JSON usa AJAX.
+\nCORRECCIÓN DE INICIO:\n- El idioma ahora usa es_MX automáticamente si la URL no incluye ?locale=.\n- El cargador de idioma tiene fallback a español si falla otro idioma.\n- Esto permite que app.init se ejecute y aparezcan el porcentaje de carga, el botón y la barra inferior cuando los recursos cargan correctamente.\n- Ejecutar desde un servidor HTTP local; abrir index.html como file:// puede bloquear la solicitud AJAX del JSON.\n

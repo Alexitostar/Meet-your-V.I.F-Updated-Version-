@@ -1,0 +1,334 @@
+<!doctype html>
+<html class="no-js">
+    <head>
+        <meta charset="utf-8">
+        <title>Equestria_Girls_2014</title>
+        <meta name="description" content="">
+        <!--<meta name="viewport" content="width=device-width, initial-scale=1">-->
+        <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height">
+        <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+
+        <link rel="stylesheet" href="fonts/stylesheet.css" type="text/css"/>
+        <link rel="stylesheet" href="styles/vendor.min.css"/>
+
+        <link rel="stylesheet" href="styles/main.min.css"/>
+        <style>
+        html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
+        #language-selector{position:fixed;inset:0;z-index:999999;display:flex;align-items:center;justify-content:center;
+          background:#000 url('images/language_bg.png') center center/contain no-repeat;}
+        #language-selector .choices{display:flex;align-items:center;justify-content:center;gap:34px;margin-top:120px;padding:0 12px;max-width:100%;box-sizing:border-box}
+        #language-selector button{appearance:none;border:0;background:transparent;padding:0;cursor:pointer;
+          display:flex;flex-direction:column;align-items:center;gap:8px;transition:transform .16s ease;touch-action:manipulation}
+        #language-selector button:hover,#language-selector button:focus-visible,#language-selector button:active{transform:scale(1.08)}
+        #language-selector button:focus{outline:none}
+        #language-selector .language-label{font-family:Arial,sans-serif;font-size:20px;font-weight:bold;color:#fff;
+          text-shadow:2px 2px 4px #49305e;text-align:center;white-space:nowrap}
+        #language-selector img{width:125px;height:112px;object-fit:contain;display:block}
+        @media(max-width:600px){#language-selector .choices{gap:8px;margin-top:90px;width:100%}
+          #language-selector button{min-width:0;flex:1}
+          #language-selector img{width:min(27vw,112px);height:min(25vw,100px)}
+          #language-selector .language-label{font-size:clamp(11px,3.1vw,16px);white-space:normal;line-height:1.15}}
+        </style>
+
+
+        <script src="scripts/modernizr.min.js"></script>
+
+		
+
+        
+		
+
+    </head>
+    <body>
+        <div id="language-selector" aria-label="Language selection">
+            <div class="choices">
+                <button type="button" data-locale="en_US" aria-label="English">
+                    <span class="language-label">English</span>
+                    <img src="images/language_en.png" alt="">
+                </button>
+                <button type="button" data-locale="es_MX" aria-label="Español Latino">
+                    <span class="language-label">Español Latino</span>
+                    <img src="images/language_es.png" alt="">
+                </button>
+                <button type="button" data-locale="pt_BR" aria-label="Português Brasileiro">
+                    <span class="language-label">Português Brasileiro</span>
+                    <img src="images/language_pt_BR.png" alt="Brasil">
+                </button>
+            </div>
+        </div>
+        <div id="equestria_wrap">
+            <section id="intro">
+                <div class="pony-group"></div>
+                <div class="canvas">
+                    <canvas id="intro_canvas" width="780" height="198"></canvas>
+                </div>
+                <div class="intro-loader-text transition-300ms">
+                    <span data-text="intro-1"></span>
+                </div>
+                <div class="intro-head-1" data-text="intro-2"></div>
+                <div class="intro-head-2" data-text="intro-3"></div>
+                <div class="ui-btn-1">
+                    <span data-text="lets-go"></span>
+                </div>
+            </section>
+
+            <section id="cafeteria">
+                <div class="inner-wrap">
+                    <div class="bg-left"></div>
+                    <div class="bg-right"></div>
+                    <div id="Sonata_Dusk" class="character pos-2"></div>
+                    <div id="Adagio_Dazzle" class="character pos-3"></div>
+                    <div id="Rainbow_Dash" class="character pos-4"></div>
+                    <div id="Pinkie_Pie" class="character pos-5"></div>
+                    <div id="Sunset_Shimmer" class="character pos-6"></div>
+                    <div id="Twilight_Sparkle" class="character pos-7"></div>
+                    <div id="Fluttershy" class="character pos-8"></div>
+                    <div id="Trixie" class="character pos-9"></div>
+                    <div id="Aria_Blaze" class="character pos-10"></div>
+                    <div id="Applejack" class="character pos-11"></div>
+                    <div id="Rarity" class="character pos-1"></div>
+                    <div id="Celestia" class="character pos-12"></div>
+                    <div id="DJ_Pon-3" class="character pos-13"></div>
+                    <div id="Flash_Sentry" class="character pos-14"></div>
+                    <div id="Luna" class="character pos-15"></div>
+                    <div id="Sweetie_Belle" class="character pos-16"></div>
+                    <div id="Apple_Bloom" class="character pos-17"></div>
+                    <div id="Octavia" class="character pos-18"></div>
+                    <div id="Scootaloo" class="character pos-19"></div>
+                    <div id="Photo_Finish" class="character pos-20"></div>
+                    <div id="Left_Over_1" class="character pos-21"></div>
+                    <div id="The_Illusions" class="character pos-22"></div>
+                    <div id="Left_Over_2" class="character pos-23"></div>
+                    <div id="Left_Over_3" class="character pos-24"></div>
+                    <div class="blurbs">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="arrow-left hide disable" oncontextmenu="return false;"></div>
+                <div class="arrow-right hide" oncontextmenu="return false;"></div>
+                <div class="character-title transition-300ms hide"></div>
+                <div class="canvas transition-300ms hide">
+                    <canvas id="cafeteria_canvas" width="780" height="198"></canvas>
+                </div>
+                <div class="question-box transition-300ms">
+                    <div class="question"></div>
+                    <ul>
+                        <li>
+                            <div></div>
+                            <span></span>
+                        </li>
+                        <li>
+                            <div></div>
+                            <span></span>
+                        </li>
+                        <li>
+                            <div></div>
+                            <span></span>
+                        </li>
+                    </ul>
+                    <div class="chat-later" data-text="prompt-return"><span></span></div>
+                </div>
+                <div class="reaction-box transition-300ms">
+                    <span></span>
+                </div>
+                <div class="vif-prompt transition-300ms">
+                    <span data-text="prompt-question"></span>
+                </div>
+                <div class="ui-btn-3 transition-300ms">
+                    <span data-text="prompt-choice-2"></span>
+                </div>
+                <div class="ui-btn-4 transition-300ms">
+                    <span data-text="prompt-choice-1"></span>
+                </div>
+            </section>
+
+            <section id="VIF" class="transition-300ms">
+                <div class="shape-bg"></div>
+                <div class="sparkles">
+                    <canvas id="sparkles_canvas" width="390" height="198"></canvas>
+                </div>
+                <div class="mark transition-300ms"></div>
+                <div class="spotlight transition-300ms"></div>
+                <div class="ticket">
+                    <div class="venue" data-text="venue"></div>
+                    <div class="seat">
+                        <span class="seat-text" data-text="seat"></span>&nbsp;
+                        <span class="seat-val" data-text="seat-number"></span>
+                    </div>
+                    <div class="section">
+                        <span class="section-text" data-text="section"></span>&nbsp;
+                        <span class="section-val" data-text="center-stage"></span>
+                    </div>
+                    <div class="entrance" data-text="mane-stage"></div>
+                    <div class="event"></div>
+                    <div class="char-name"></div>
+                    <div class="band-name">&&nbsp;<span></span></div>
+                </div>
+                <div class="character"></div>
+                <div class="name"></div>
+                <div class="headline"></div>
+                <div class="prompt-1" data-text="resolution-question-1"></div>
+                <div class="prompt-2" data-text="resolution-question-2"></div>
+                <div class="ui-btn-5">
+                    <span data-text="resolution-choice-1"></span>
+                </div>
+                <div class="ui-btn-6">
+                    <span data-text="print-ticket"></span>
+                </div>
+            </section>
+
+            <section id="concert">
+                <canvas id="concert_canvas" width="960" height="550"></canvas>
+                <div class="ui-btn-7 transition-300ms" data-text="next"></div>
+                <div class="end-screen transition-300ms">
+                    <div class="mark"></div> <!--temp class val-->
+                    <div class="ticket">
+                        <div class="venue" data-text="venue"></div>
+                        <div class="seat">
+                            <span class="seat-text" data-text="seat"></span>&nbsp;
+                            <span class="seat-val" data-text="seat-number"></span>
+                        </div>
+                        <div class="section">
+                            <span class="section-text" data-text="section"></span>&nbsp;
+                            <span class="section-val" data-text="center-stage"></span>
+                        </div>
+                        <div class="entrance" data-text="mane-stage"></div>
+                        <div class="event"></div>
+                        <div class="char-name"></div>
+                        <div class="band-name">&&nbsp;<span></span></div>
+                    </div>
+                    <div class="character"></div> <!--temp class val-->
+                    <div class="resolution" data-text="end-head"></div>
+                    <div class="prompt" data-text="end-question"></div>
+                    <div class="ui-btn-8" data-text="end-choice-1"></div>
+                    <div class="ui-btn-6">
+                        <span data-text="print-ticket"></span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="htp" class="transition-300ms">
+                <div class="shape-bg"></div>
+                <div class="htp-text" data-text="htp"></div>
+                <div class="htp-friends" data-text="htp-friends"></div>
+                <div class="ui-btn-2">
+                    <span data-text="lets-go"></span>
+                </div>
+                <div class="htp-img-slider">
+                    <div>
+                        <span data-text="htp-head-1"></span>
+                        <img src="images/htp-img-1.png" width="458" height="203"/>
+                    </div>
+                    <div>
+                        <span data-text="htp-head-2"></span>
+                        <img src="images/htp-img-2.png" width="458" height="203"/>
+                    </div>
+                    <div>
+                        <span data-text="htp-head-3"></span>
+                        <img src="images/htp-img-3.png" width="458" height="203"/>
+                    </div>
+                </div>
+                <div class="htp-left inactive"></div>
+                <div class="htp-right"></div>
+            </section>
+
+            <div id="ui_top">
+                <div class="logo transition-300ms"></div>
+                <div class="htp-btn">
+                    <span data-text="htp" class="transition-300ms"></span>
+                    <div></div>
+                </div>
+                <div class="audio-btn">
+                    <div class="audio-btn-tag transition-300ms">
+                        <div class="vol-up"></div>
+                        <div class="vol-down"></div>
+                    </div>
+                    <div class="audio-btn-image"></div>
+                </div>
+            </div>
+            <div id="ui_bottom">
+                <div data-text="goal-question" class="goal-question"></div>
+                <div data-text="goal-action" class="goal-action"></div>
+                <div class="logo-left"></div>
+                <div class="logo-right transition-300ms"></div>
+            </div>
+            <div id="preloader">
+                <div data-text="loading" class="preloader-text"></div>
+            </div>
+        </div>
+
+        <div id="print_cover"></div>
+        <div id="print_content_wrap">
+            <div id="print_content">
+                <img class="print-bg" src="images/print-bg.jpg" width="768" height="1008"/>
+                <img src="images/print/Adagio_Dazzle.png" width="364" height="348" class="mark"/>
+                <img src="images/cafeteria_ponys/Adagio_Dazzle.png" width="360" height="521" class="character"/>
+                <div class="print-vif" data-text="print-vif"></div>
+                <div class="print-name"><span>Adagio Dazzle</span></div>
+                <div class="print-headline">Let's be forever friends, starting today!</div>
+                <div class="print-prompt"><span data-text="resolution-question"></span></div>
+                <div class="print-name-2"><span>Adagio Dazzle</span></div>
+                <div class="ticket">
+                    <img src="images/ticket-bg.png" width="466" height="156"/>
+                    <div class="venue" data-text="venue"></div>
+                    <div class="seat">
+                        <span class="seat-text" data-text="seat"></span>&nbsp;
+                        <span class="seat-val" data-text="seat-number"></span>
+                    </div>
+                    <div class="section">
+                        <span class="section-text" data-text="section"></span>&nbsp;
+                        <span class="section-val" data-text="center-stage"></span>
+                    </div>
+                    <div class="entrance" data-text="mane-stage"></div>
+                    <div class="event"></div>
+                    <div class="char-name"></div>
+                    <div class="band-name">&&nbsp;<span></span></div>
+                </div>
+            </div>
+        </div>
+        <script src="scripts/vendor.min.js"></script>
+
+        <script src="scripts/localize.min.js"></script>
+
+        <script src="scripts/main.min.js"></script>
+        <script>
+        (function(){
+            function startGame(locale){
+                $(function(){
+                    $("head link[rel='stylesheet']").last().after(
+                        "<link rel='stylesheet' href='json/adjustments_" + locale + ".css' type='text/css'>"
+                    );
+                    localize(locale, function(data){ app.init(data); });
+
+                    var $gameWrap = $('#equestria_wrap');
+                    var winWidth = $(window).innerWidth();
+                    var gameWidth = 960;
+                    $(window).resize(resizeGame);
+                    function resizeGame(){
+                        winWidth = $(window).innerWidth();
+                        var scale = Math.min(window.innerWidth / gameWidth, window.innerHeight / 550);
+                        $gameWrap.css('transform', 'scale(' + scale + ')');
+                        $gameWrap.css({'transform-origin':'top center'});
+                        try { parent.postMessage("iframeHeight:"+Math.ceil($gameWrap[0].getBoundingClientRect().height),"*"); } catch(e){}
+                    }
+                    resizeGame();
+                    if(locale == "fr_CA"){
+                        $(".htp-img-slider div:nth-child(2)").find("img").attr("src","images/htp-img-2_fr-ca.png");
+                    }
+                });
+            }
+            document.addEventListener("DOMContentLoaded", function(){
+                var selector=document.getElementById("language-selector");
+                if(!selector) return;
+                selector.querySelectorAll("button[data-locale]").forEach(function(button){
+                    button.addEventListener("click",function(){
+                        var locale=button.getAttribute("data-locale");
+                        selector.remove();
+                        startGame(locale);
+                    });
+                });
+            });
+        })();
+        </script>
+</body>
+</html>
