@@ -1,0 +1,1068 @@
+{
+  "equestria-girls": {
+    "Twilight_Sparkle": {
+      "name": "Twilight Sparkle",
+      "band": 0,
+      "headline": "Hi! I really like your style.",
+      "proactive": [
+        {
+          "question": "¿Dónde te ves un sábado de lluvia?",
+          "answers": [
+            "Acurrucada con un buen libro.",
+            "¡Salpicando agua de charcos!",
+            "¿Me pareció oír \"sesión de belleza\"?"
+          ],
+          "values": [
+            "Twilight Sparkle",
+            "Rainbow Dash",
+            "Rarity"
+          ],
+          "reactions": [
+            "Muy relajante.",
+            "¡Qué divertido!",
+            "¡No hay nada igual!"
+          ]
+        },
+        {
+          "question": "¿Qué es lo que a tus amigos más les gusta de ti?",
+          "answers": [
+            "No hay problema que la amistad no pueda resolver.",
+            "¿Qué puede no gustarles?",
+            "Soy totalmente confiable."
+          ],
+          "values": [
+            "Twilight Sparkle",
+            "Aria Blaze",
+            "Sunset Shimmer"
+          ],
+          "reactions": [
+            "Los amigos son para siempre.",
+            "Conocerme es quererme.",
+            "Lo que sea por un amigo."
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "¿Qué es lo más genial de tu cuarto?",
+          "answers": [
+            "Muchas fotos de mi familia.",
+            "Todo está en orden.",
+            "Los peluches lo mantienen cálido."
+          ],
+          "values": [
+            "Applejack",
+            "Twilight Sparkle",
+            "Fluttershy"
+          ],
+          "reactions": [
+            "Nada mejor que la familia.",
+            "¡Mi clase de cuarto!",
+            "¡Son buenos para abrazar!"
+          ]
+        },
+        {
+          "question": "¿Qué pasa cuando metes la pata (delante de todos)?",
+          "answers": [
+            "Simulo que lo hice a propósito.",
+            "Hago una broma, y todos nos reímos.",
+            "Sigo adelante. Los amigos entienden."
+          ],
+          "values": [
+            "Sonata Dusk",
+            "Pinkie Pie",
+            "Twilight Sparkle"
+          ],
+          "reactions": [
+            "Guiño.",
+            "JA JA.",
+            "Totalmente."
+          ]
+        }
+      ],
+      "repeaters": [
+        "¡Hola de nuevo!",
+        "¡Disfruta del acto central!",
+        "Me haces sonreír."
+      ]
+    },
+    "Applejack": {
+      "name": "Applejack",
+      "band": 0,
+      "headline": "¡Hola, compañera! Eres mi clase de chica.",
+      "proactive": [
+        {
+          "question": "¿Qué te hace destacarte entre la multitud?",
+          "answers": [
+            "Me tomo mi tiempo para lucir lo mejor posible.",
+            "Soy la que cuenta los chistes.",
+            "Luzco un estilo bien personal."
+          ],
+          "values": [
+            "Rarity",
+            "Pinkie Pie",
+            "Applejack"
+          ],
+          "reactions": [
+            "El estilo dice muchísimo.",
+            "La vida es para reír.",
+            "Tengo que ser yo."
+          ]
+        },
+        {
+          "question": "Tienes trabajo que hacer. ¿Cuál es tu estilo?",
+          "answers": [
+            "Soy muy trabajadora.",
+            "Puedes contar con mi ayuda.",
+            "Lo siento, tengo otros planes."
+          ],
+          "values": [
+            "Applejack",
+            "Twilight Sparkle",
+            "Aria Blaze"
+          ],
+          "reactions": [
+            "¡Sabía que me caías bien!",
+            "Para eso están los amigos.",
+            "Soy alérgica al trabajo."
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "¿Qué buscas en una amiga?",
+          "answers": [
+            "Súper tierna.",
+            "Le encanta reír.",
+            "Siempre sincera."
+          ],
+          "values": [
+            "Fluttershy",
+            "Pinkie Pie",
+            "Applejack"
+          ],
+          "reactions": [
+            "¡Como tú!",
+            "Totalmente.",
+            "Así son los amigos de verdad."
+          ]
+        },
+        {
+          "question": "¿Qué te pondrías para ir a un concierto?",
+          "answers": [
+            "Un sombrero de vaquero lo dice todo.",
+            "Brillos, por supuesto.",
+            "Me pongo la última moda."
+          ],
+          "values": [
+            "Applejack",
+            "Twilight Sparkle",
+            "Rarity"
+          ],
+          "reactions": [
+            "Nada supera un sombrero.",
+            "El brillo es muy glamuroso.",
+            "El estilo es mi marca."
+          ]
+        }
+      ],
+      "repeaters": [
+        "Hey, friend!",
+        "¡Arre!",
+        "¡Síiiiiiiiiiiii!"
+      ]
+    },
+    "Rainbow_Dash": {
+      "name": "Rainbow Dash",
+      "band": 0,
+      "headline": "¡Eso es! Sabía que eras genial.",
+      "proactive": [
+        {
+          "question": "¿Qué es lo mejor de practicar un deporte?",
+          "answers": [
+            "El mero hecho de estar al aire libre.",
+            "Demostrar mis habilidades.",
+            "Me gusta lucir los uniformes."
+          ],
+          "values": [
+            "Applejack",
+            "Rainbow Dash",
+            "Rarity"
+          ],
+          "reactions": [
+            "¡Qué divertido!",
+            "¡Mírame!",
+            "El estilo siempre gana."
+          ]
+        },
+        {
+          "question": "¿Qué pasa cuando hay una prueba sorpresa en el colegio?",
+          "answers": [
+            "Hago lo que puedo para terminar rápido.",
+            "No es nada lindo.",
+            "Le digo al profesor que no es justo."
+          ],
+          "values": [
+            "Rainbow Dash",
+            "Sonata Dusk",
+            "Aria Blaze"
+          ],
+          "reactions": [
+            "¡Lista para lo que venga!",
+            "¿Puedo responder \"no estoy segura\"?",
+            "Vale la pena intentarlo."
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "¿Qué frase te describe mejor?",
+          "answers": [
+            "Amiga hasta el fin.",
+            "A viva voz y con orgullo.",
+            "La confianza es imprescindible."
+          ],
+          "values": [
+            "Twilight Sparkle",
+            "Rainbow Dash",
+            "Applejack"
+          ],
+          "reactions": [
+            "Esa soy yo.",
+            "Allá voy, mundo.",
+            "¿Hay algún otro modo?"
+          ]
+        },
+        {
+          "question": "¿Qué instrumento te gustaría tocar?",
+          "answers": [
+            "Batería.",
+            "Guitarra-teclado.",
+            "Guitarra."
+          ],
+          "values": [
+            "Pinkie Pie",
+            "Rarity",
+            "Rainbow Dash"
+          ],
+          "reactions": [
+            "¡Me llaman \"descompasada\"!",
+            "JA JA.",
+            "Totalmente."
+          ]
+        }
+      ],
+      "repeaters": [
+        "¡Ey!",
+        "¿Sigues allí?",
+        "¡Ya casi es hora de irse!"
+      ]
+    },
+    "Rarity": {
+      "name": "Rarity",
+      "band": 0,
+      "headline": "¡Tienes un gusto increíble y te ves fabulosa!",
+      "proactive": [
+        {
+          "question": "Hora de buscar ropa nueva. ¿Qué te parece?",
+          "answers": [
+            "¡Sí! ¡Me ENCANTA ir de compras!",
+            "La ropa que tengo está bien, gracias.",
+            "¿Podemos comer algo en el centro comercial?"
+          ],
+          "values": [
+            "Rarity",
+            "Applejack",
+            "Sonata Dusk"
+          ],
+          "reactions": [
+            "¡Ya veo que seremos amigas!",
+            "Te ves muy bien.",
+            "Estaba pensando que podríamos."
+          ]
+        },
+        {
+          "question": "¿Cómo te arreglas el pelo generalmente?",
+          "answers": [
+            "Marco la tendencia, y el resto me sigue.",
+            "Me hago una colita de caballo alta.",
+            "Siempre pruebo nuevos estilos."
+          ],
+          "values": [
+            "Adagio Dazzle",
+            "Rainbow Dash",
+            "Rarity"
+          ],
+          "reactions": [
+            "Suele suceder cuando eres genial.",
+            "Nada como el poder de una pony.",
+            "¿No es divertido?"
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "¿Cómo te preparas para ir a algún lugar especial?",
+          "answers": [
+            "¿Qué tiene de malo lo que tengo puesto?",
+            "Siempre estoy lista para arreglarme.",
+            "Creo un look único."
+          ],
+          "values": [
+            "Aria Blaze",
+            "Pinkie Pie",
+            "Rarity"
+          ],
+          "reactions": [
+            "Sentirse bien es verse bien.",
+            "Sí, ya lo veo.",
+            "¡Ooooh, ese es mi estilo también!"
+          ]
+        },
+        {
+          "question": "¿Qué regalo le harías a una amiga?",
+          "answers": [
+            "Algo hermoso que yo haya diseñado.",
+            "Frutas o flores de mi casa.",
+            "Mi amistad es regalo suficiente."
+          ],
+          "values": [
+            "Rarity",
+            "Applejack",
+            "Adagio Dazzle"
+          ],
+          "reactions": [
+            "Se nota que eres creativa.",
+            "¡Perfecto!",
+            "Ya lo creo."
+          ]
+        }
+      ],
+      "repeaters": [
+        "Hola de nuevo",
+        "Hi!",
+        "Te ves bien."
+      ]
+    },
+    "Pinkie_Pie": {
+      "name": "Pinkie Pie",
+      "band": 0,
+      "headline": "¡Me encanta tu sentido del humor!",
+      "proactive": [
+        {
+          "question": "¿Qué haces cuando te sientes nerviosa?",
+          "answers": [
+            "Trato de ser fuerte.",
+            "Nunca jamás me sucede.",
+            "Hago una broma para romper el hielo."
+          ],
+          "values": [
+            "Fluttershy",
+            "Adagio Dazzle",
+            "Pinkie Pie"
+          ],
+          "reactions": [
+            "Me siento taaan identificada.",
+            "Fantástico, ¿no?",
+            "Siempre hay tiempo para divertirse."
+          ]
+        },
+        {
+          "question": "¿Cuál es tu actividad favorita en las pijamadas?",
+          "answers": [
+            "Manicura.",
+            "Comer algo dulce.",
+            "Poder por fin dormir."
+          ],
+          "values": [
+            "Rarity",
+            "Pinkie Pie",
+            "Aria Blaze"
+          ],
+          "reactions": [
+            "¡Me encanta el púrpura!",
+            "Me encantan los dulces.",
+            "¡Yo no puedo quedarme levantada hasta tarde!"
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "¿Qué piensas del color rosado?",
+          "answers": [
+            "Estoy obsesionada. ¡Me encanta, encanta, encanta!",
+            "¡Me gustan todos los colores! Es divertido combinarlos.",
+            "El rosado es tierno. ¡Yo no soy así!"
+          ],
+          "values": [
+            "Pinkie Pie",
+            "Rarity",
+            "Adagio Dazzle"
+          ],
+          "reactions": [
+            "¡Es sin duda el mejor!",
+            "Me encanta lo que tienes puesto.",
+            "Estoy de acuerdo."
+          ]
+        },
+        {
+          "question": "¿Qué tipo de película prefieres?",
+          "answers": [
+            "Mi estilo es el drama.",
+            "Comedias. ¡Me gusta reír!",
+            "Acción, acción, ¡quiero acción!"
+          ],
+          "values": [
+            "Aria Blaze",
+            "Pinkie Pie",
+            "Rainbow Dash"
+          ],
+          "reactions": [
+            "La vida es un tema serio.",
+            "¿Qué más divertido que eso?",
+            "¡Sí!"
+          ]
+        }
+      ],
+      "repeaters": [
+        "¡Oh, ey!",
+        "¡Qué graciosa!",
+        "¡Hola de nuevo!"
+      ]
+    },
+    "Fluttershy": {
+      "name": "Fluttershy",
+      "band": 0,
+      "headline": "Eres una amiga muy amable.",
+      "proactive": [
+        {
+          "question": "¿Cómo darías ánimo a una amiga?",
+          "answers": [
+            "Diría algo tierno que de verdad sienta.",
+            "Cantar siempre funciona.",
+            "Los cambios de imagen hacen todo mejor."
+          ],
+          "values": [
+            "Fluttershy",
+            "Aria Blaze",
+            "Rarity"
+          ],
+          "reactions": [
+            "Eso siempre hace sonreír.",
+            "Muy cierto.",
+            "Siempre funciona."
+          ]
+        },
+        {
+          "question": "¿Cómo es la mascota perfecta para ti?",
+          "answers": [
+            "Una que me sigue en todo.",
+            "Los animales de granja bebés son adorables.",
+            "Me ENCANTAN todos los animales."
+          ],
+          "values": [
+            "Adagio Dazzle",
+            "Applejack",
+            "Fluttershy"
+          ],
+          "reactions": [
+            "El entrenamiento es muy importante.",
+            "Sí, ¿no?",
+            "¡A mí también!"
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "¿Cómo te sentirías sobre un escenario?",
+          "answers": [
+            "¡Estoy lista! ¡Hagamos bailar al público!",
+            "Aterrorizada. Pero no puedo decepcionarlos.",
+            "Será divertido."
+          ],
+          "values": [
+            "Rainbow Dash",
+            "Fluttershy",
+            "Pinkie Pie"
+          ],
+          "reactions": [
+            "Nada mejor que la familia.",
+            "¡Mi clase de cuarto!",
+            "¡Son buenos para abrazar!"
+          ]
+        },
+        {
+          "question": "¿Qué tienes en los pies cuando bailas?",
+          "answers": [
+            "Los zapatos perfectos para completar mi look.",
+            "Botas, ¿qué si no?",
+            "¡Me gusta bailar en medias!"
+          ],
+          "values": [
+            "Rarity",
+            "Applejack",
+            "Fluttershy"
+          ],
+          "reactions": [
+            "Tienes buen gusto.",
+            "Vivo con ellas.",
+            "¡Silenciosas y cómodas!"
+          ]
+        }
+      ],
+      "repeaters": [
+        "How's it going?",
+        "Hello again.",
+        "Jajajajajajaja."
+      ]
+    },
+    "Sunset_Shimmer": {
+      "name": "Sunset Shimmer",
+      "band": 0,
+      "headline": "¡Creo que es hora de sacudirse!",
+      "proactive": [
+        {
+          "question": "¿Cómo te gusta pasar el tiempo después de la escuela?",
+          "answers": [
+            "¡Deportes!",
+            "Estar con amigos",
+            "I get creative."
+          ],
+          "values": [
+            "Rainbow Dash",
+            "Sunset Shimmer",
+            "Rarity"
+          ],
+          "reactions": [
+            "I wish you were on my team.",
+            "The best!",
+            "That's my passion."
+          ]
+        },
+        {
+          "question": "My best friend is someone who...",
+          "answers": [
+            "Understands me.",
+            "Loves adventure as much as I do.",
+            "Shares and cares."
+          ],
+          "values": [
+            "Sunset Shimmer",
+            "Rainbow Dash",
+            "Twilight Sparkle"
+          ],
+          "reactions": [
+            "Best friends always understand.",
+            "You can say that again.",
+            "Good answer."
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "What do you do for your friends?",
+          "answers": [
+            "I'm always there when they need someone to talk to.",
+            "I keep everyone getting along.",
+            "I protect them as much as I can."
+          ],
+          "values": [
+            "Fluttershy",
+            "Twilight Sparkle",
+            "Sunset Shimmer"
+          ],
+          "reactions": [
+            "I'm sure they really appreciate that.",
+            "That's how it should be.",
+            "They're lucky to have you."
+          ]
+        },
+        {
+          "question": "What's your typical Saturday morning like?",
+          "answers": [
+            "Relaxed, with nothing planned.",
+            "I do something different every week.",
+            "Chores before fun."
+          ],
+          "values": [
+            "Aria Blaze",
+            "Sunset Shimmer",
+            "Applejack"
+          ],
+          "reactions": [
+            "I love my free time.",
+            "That makes you unpredictable!",
+            "It feels good when everything's done!"
+          ]
+        }
+      ],
+      "repeaters": [
+        "Yeah?",
+        "Hmmmmm.",
+        "Soooo..."
+      ]
+    },
+    "Adagio_Dazzle": {
+      "name": "Adagio Dazzle",
+      "band": 1,
+      "headline": "Things are about to get crazy!",
+      "proactive": [
+        {
+          "question": "What's your playing style?",
+          "answers": [
+            "I do my best. What else can I do?",
+            "Sometimes you win, sometimes you lose. The fun is in playing.",
+            "Winning is everything."
+          ],
+          "values": [
+            "Twilight Sparkle",
+            "Applejack",
+            "Adagio Dazzle"
+          ],
+          "reactions": [
+            "I like your style.",
+            "Agreed!",
+            "That's right."
+          ]
+        },
+        {
+          "question": "How do you decide what to do with your friends?",
+          "answers": [
+            "I'm in charge.",
+            "We all vote.",
+            "I follow everyone else."
+          ],
+          "values": [
+            "Adagio Dazzle",
+            "Rarity",
+            "Aria Blaze"
+          ],
+          "reactions": [
+            "No, I'm in charge!",
+            "That's the fairest way.",
+            "Making decisions is a lot of work, isn't it?"
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "What job would you like to try someday? ",
+          "answers": [
+            "Baker.",
+            "Magician.",
+            "The boss."
+          ],
+          "values": [
+            "Pinkie Pie",
+            "Trixie",
+            "Adagio Dazzle"
+          ],
+          "reactions": [
+            "Ahh, the sweet life!",
+            "Always have a trick up your sleeve!",
+            "Yes, I like being in charge too."
+          ]
+        },
+        {
+          "question": "How do you rock?",
+          "answers": [
+            "I'm the lead singer.",
+            "I bring the energy at just the right moment.",
+            "I'm happy being a backup singer."
+          ],
+          "values": [
+            "Adagio Dazzle",
+            "Rainbow Dash",
+            "Fluttershy"
+          ],
+          "reactions": [
+            "The best is the best.",
+            "Fantastic!",
+            "There's nothing wrong with that."
+          ]
+        }
+      ],
+      "repeaters": [
+        "Hello again.",
+        "Yeah?",
+        "Excuse me."
+      ]
+    },
+    "Sonata_Dusk": {
+      "name": "Aria Blaze",
+      "band": 1,
+      "headline": "Do I know you? We should hang out.",
+      "proactive": [
+        {
+          "question": "What hobby sounds fun to you?",
+          "answers": [
+            "Sewing is really creative.",
+            "Book club.",
+            "Taking a nap!"
+          ],
+          "values": [
+            "Rarity",
+            "Twilight Sparkle",
+            "Sonata Dusk"
+          ],
+          "reactions": [
+            "I make my own clothes.",
+            "I love reading.",
+            "Nothing beats that."
+          ]
+        },
+        {
+          "question": "How do you like to have lunch?",
+          "answers": [
+            "I go to the vending machine.",
+            "With family.",
+            "Fast food."
+          ],
+          "values": [
+            "Sonata Dusk",
+            "Applejack",
+            "Rainbow Dash"
+          ],
+          "reactions": [
+            "See you there!",
+            "Togetherness is the best.",
+            "Save time for other things!"
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "What's your favorite place to go on vacation?",
+          "answers": [
+            "I like staying home.",
+            "Somewhere outdoors.",
+            "Big cities."
+          ],
+          "values": [
+            "Fluttershy",
+            "Applejack",
+            "Sonata Dusk"
+          ],
+          "reactions": [
+            "There's no place like home.",
+            "What's better?",
+            "I soak up the energy."
+          ]
+        },
+        {
+          "question": "What do you do when you hear a secret?",
+          "answers": [
+            "I tell everyone right away (sorry).",
+            "What secret?",
+            "I can keep it forever."
+          ],
+          "values": [
+            "Sonata Dusk",
+            "Pinkie Pie",
+            "Twilight Sparkle"
+          ],
+          "reactions": [
+            "Yeah, they're hard to keep!",
+            "Sooo true.",
+            "You're a good friend."
+          ]
+        }
+      ],
+      "repeaters": [
+        "How's it going?",
+        "Do I know you?",
+        "Haven't we met before?"
+      ]
+    },
+    "Aria_Blaze": {
+      "name": "Sonata Dusk",
+      "band": 1,
+      "headline": "You're going to love my magical voice.",
+      "proactive": [
+        {
+          "question": "Your talents shine brightest when you...",
+          "answers": [
+            "Play sports.",
+            "Sing.",
+            "Tell jokes."
+          ],
+          "values": [
+            "Rainbow Dash",
+            "Aria Blaze",
+            "Pinkie Pie"
+          ],
+          "reactions": [
+            "It's good for you!",
+            "Me too.",
+            "The life of the party!"
+          ]
+        },
+        {
+          "question": "What makes your heart race?",
+          "answers": [
+            "Beautiful new clothes.",
+            "Discovering a great book!",
+            "The energy of a crowd."
+          ],
+          "values": [
+            "Rarity",
+            "Twilight Sparkle",
+            "Aria Blaze"
+          ],
+          "reactions": [
+            "You look amazing today.",
+            "It always takes me by surprise.",
+            "How exciting!"
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "When you're in the spotlight, you...",
+          "answers": [
+            "Run away.",
+            "Turn up your energy.",
+            "Take charge."
+          ],
+          "values": [
+            "Fluttershy",
+            "Rainbow Dash",
+            "Aria Blaze"
+          ],
+          "reactions": [
+            "It's all good.",
+            "I bet!",
+            "Someone has to!"
+          ]
+        },
+        {
+          "question": "What happens when it's time to clean your room?",
+          "answers": [
+            "I complain a lot, but I do it.",
+            "I make it sparkle.",
+            "I try to get out of it."
+          ],
+          "values": [
+            "Aria Blaze",
+            "Rarity",
+            "Trixie"
+          ],
+          "reactions": [
+            "There are so many better things to do.",
+            "I love that feeling.",
+            "I'd like to know how you do it."
+          ]
+        }
+      ],
+      "repeaters": [
+        "Hey.",
+        "Hey!",
+        "How's it going?"
+      ]
+    },
+    "Trixie": {
+      "name": "Trixie",
+      "headline": "We're about to rock!",
+      "band": 1,
+      "proactive": [
+        {
+          "question": "You're running late for the main event. What would you text?",
+          "answers": [
+            "I AM the main event.",
+            "I'll be there in a second.",
+            "Oh, is it today?"
+          ],
+          "values": [
+            "Aria Blaze",
+            "Trixie",
+            "Sonata Dusk"
+          ],
+          "reactions": [
+            "They can wait!",
+            "Sounds magical.",
+            "I forgot."
+          ]
+        },
+        {
+          "question": "What's your favorite kind of party?",
+          "answers": [
+            "Family get-together.",
+            "Surprise!",
+            "A makeover party for everyone."
+          ],
+          "values": [
+            "Applejack",
+            "Trixie",
+            "Rarity"
+          ],
+          "reactions": [
+            "My family means everything to me.",
+            "Now that's a party.",
+            "It brings out everyone's beauty."
+          ]
+        }
+      ],
+      "reactive": [
+        {
+          "question": "What's your style when entering a room?",
+          "answers": [
+            "I sneak in quietly.",
+            "I show up when they least expect it.",
+            "I rush in."
+          ],
+          "values": [
+            "Fluttershy",
+            "Trixie",
+            "Rainbow Dash"
+          ],
+          "reactions": [
+            "I like your style.",
+            "Like magic!",
+            "That's how it's done."
+          ]
+        },
+        {
+          "question": "What recharges you?",
+          "answers": [
+            "Being the center of attention.",
+            "Spending time with pets.",
+            "A good competition."
+          ],
+          "values": [
+            "Aria Blaze",
+            "Fluttershy",
+            "Trixie"
+          ],
+          "reactions": [
+            "That's what keeps me going.",
+            "Animals are so sweet, aren't they?",
+            "I'm sure I can beat you."
+          ]
+        }
+      ],
+      "repeaters": [
+        "Excuse me.",
+        "Yeah?",
+        "We've met before, haven't we?"
+      ]
+    },
+    "DJ_Pon-3": {
+      "name": "DJ Pon-3",
+      "repeaters": [
+        "..."
+      ]
+    },
+    "The_Illusions": {
+      "name": "The Illusions",
+      "repeaters": [
+        "Hey."
+      ]
+    },
+    "Octavia": {
+      "name": "Octavia",
+      "repeaters": [
+        "Hey."
+      ]
+    },
+    "Photo_Finish": {
+      "name": "Photo Finish",
+      "repeaters": [
+        "Eh."
+      ]
+    },
+    "Flash_Sentry": {
+      "name": "Flash Sentry",
+      "repeaters": [
+        "What's up?"
+      ]
+    },
+    "Celestia": {
+      "name": "Celestia",
+      "repeaters": [
+        "Welcome."
+      ]
+    },
+    "Luna": {
+      "name": "Luna",
+      "repeaters": [
+        "Hi!"
+      ]
+    },
+    "Apple_Bloom": {
+      "name": "Apple Bloom",
+      "repeaters": [
+        "Hey, friend!"
+      ]
+    },
+    "Sweetie_Belle": {
+      "name": "Sweetie Belle",
+      "repeaters": [
+        "Hi."
+      ]
+    },
+    "Scootaloo": {
+      "name": "Scootaloo",
+      "repeaters": [
+        "Hi!"
+      ]
+    },
+    "Left_Over_1": {
+      "name": "Temporary Character",
+      "repeaters": [
+        "What's up?"
+      ]
+    },
+    "Left_Over_2": {
+      "name": "Temporary Character",
+      "repeaters": [
+        "Nice to meet you!"
+      ]
+    },
+    "Left_Over_3": {
+      "name": "Temporary Character",
+      "repeaters": [
+        "Greetings!"
+      ]
+    }
+  },
+  "ui-copy": {
+    "intro-1": "Meet the students of Canterlot High!",
+    "intro-2": "Find your VIF: Very Important Friend!",
+    "intro-3": "You could be her special guest at the main event!",
+    "goal-question": "Who's your VIF?",
+    "goal-action": "Meet your Very Important Friend!",
+    "loading": "Loading:",
+    "lets-go": "Let's go!",
+    "htp": "How to Play",
+    "htp-head-1": "Meet the students of Canterlot High! Don't be shy—click on someone to get started!",
+    "htp-head-2": "Answer all 6 questions to find your VIF: Very Important Friend! She's the one who's most like you!",
+    "htp-head-3": "Then you can be her special guest at the main event and see her on stage!",
+    "htp-friends": "Ready to make new friends?",
+    "prompt-head": "The main event is about to begin!",
+    "prompt-question": "Ready to meet your VIF, or chat with your other friends first?",
+    "prompt-choice-1": "Meet my VIF!",
+    "prompt-choice-2": "Keep chatting!",
+    "prompt-return": "Chat later",
+    "resolution-question-1": "Would you like to be my",
+    "resolution-question-2": "special guest at the main event?",
+    "resolution-question": "Would you like to be my special guest at the main event?",
+    "resolution-choice-1": "Of course. Let's go!",
+    "print-ticket": "Print your VIF ticket",
+    "print-vif": "Your Very Important Friend is...",
+    "event-0": "Rainbow Rocks - The Main Event",
+    "event-1": "The Dazzlings - The Main Event",
+    "venue": "Canterlot High",
+    "seat": "Seat:",
+    "seat-number": "A01",
+    "section": "Section:",
+    "center-stage": "Center Stage",
+    "mane-stage": "Main Stage - Entrance 1",
+    "go": "Go",
+    "next": "Next",
+    "end-head": "I hope you enjoyed the show!",
+    "end-question": "Would you like to meet more friends?",
+    "end-choice-1": "Of course!",
+    "band-0": "The Rainbooms",
+    "band-1": "The Dazzlings"
+  }
+}
